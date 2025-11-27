@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "604309456468",
+    "project_id": "infra-road-fl",
+    "storage_bucket": "infra-road-fl.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:604309456468:android:25e1e08d7b5b30a8844fc1",
+        "android_client_info": {
+          "package_name": "com.example.infra_road_fl"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "604309456468-p1rdbo0spe1rr07vp6s50mmf94n0bpme.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyYur5eSujZ6vZxV9AGz2eF5z_viTQqIs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "604309456468-p1rdbo0spe1rr07vp6s50mmf94n0bpme.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
